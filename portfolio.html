@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Meera Bisht | Folk Artist</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">मीरा बिष्ट</div>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="performances.html">Performances</a></li>
+                <li><a href="support.html">Support</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>My Work</h1>
+            <p>A collection of songs, paintings, crafts, and performances</p>
+        </div>
+    </section>
+
+    <!-- Filter Tabs -->
+    <section class="portfolio-filters">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All Work</button>
+                <button class="filter-btn" data-filter="music">Music</button>
+                <button class="filter-btn" data-filter="paintings">Paintings</button>
+                <button class="filter-btn" data-filter="crafts">Crafts</button>
+                <button class="filter-btn" data-filter="performances">Performances</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-section pattern-grid">
+        <div class="container">
+            <div class="portfolio-grid">
+                
+                <!-- Music Items -->
+                <div class="portfolio-item" data-category="music">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #3d5a3c 0%, #6b7d5c 100%); font-size: 4rem;">
+                            <svg style="position: absolute; inset: 0; opacity: 0.15;" viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="30" fill="none" stroke="white" stroke-width="1" stroke-dasharray="5,5"/>
+                                <path d="M50,20 L50,80 M20,50 L80,50" stroke="white" stroke-width="0.5"/>
+                            </svg>
+                            🎵
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Music</span>
+                        <h3>Bedu Pako Baro Masa</h3>
+                        <p>Traditional Kumaoni folk song celebrating the seasons and harvests of Uttarakhand.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="music">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">🎵</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Music</span>
+                        <h3>Chholia Dance Songs</h3>
+                        <p>Warrior dance music performed during festivals, symbolizing courage and heritage.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="music">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">🎵</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Music</span>
+                        <h3>Jagar - Devotional Hymns</h3>
+                        <p>Sacred songs invoking local deities, sung during night-long rituals.</p>
+                    </div>
+                </div>
+
+                <!-- Painting Items -->
+                <div class="portfolio-item" data-category="paintings">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #c45a3a 0%, #d4774e 100%); font-size: 4rem;">
+                            <svg style="position: absolute; inset: 0; opacity: 0.2;" viewBox="0 0 100 100">
+                                <rect x="20" y="20" width="60" height="60" fill="none" stroke="white" stroke-width="0.5" transform="rotate(45 50 50)"/>
+                                <circle cx="50" cy="50" r="25" fill="none" stroke="white" stroke-width="0.5"/>
+                                <circle cx="50" cy="50" r="15" fill="none" stroke="white" stroke-width="0.5"/>
+                            </svg>
+                            🎨
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Aipan Art</span>
+                        <h3>Lakshmi Chowki</h3>
+                        <p>Auspicious design for prosperity and wealth, drawn during Diwali.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="paintings">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">🎨</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Aipan Art</span>
+                        <h3>Himalayan Landscapes</h3>
+                        <p>Traditional paintings depicting snow peaks, valleys, and village life.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="paintings">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">🎨</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Aipan Art</span>
+                        <h3>Goddess Nanda Devi</h3>
+                        <p>Sacred art honoring the patron goddess of Uttarakhand.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="paintings">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">🎨</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Painting</span>
+                        <h3>Festival Series</h3>
+                        <p>Collection depicting Harela, Ghee Sankranti, and other local celebrations.</p>
+                    </div>
+                </div>
+
+                <!-- Craft Items -->
+                <div class="portfolio-item" data-category="crafts">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #7ba5b0 0%, #6b7d5c 100%); font-size: 4rem;">
+                            <svg style="position: absolute; inset: 0; opacity: 0.15;" viewBox="0 0 100 100">
+                                <path d="M10,30 L90,30 M10,40 L90,40 M10,50 L90,50 M10,60 L90,60 M10,70 L90,70" stroke="white" stroke-width="1"/>
+                                <path d="M30,10 L30,90 M40,10 L40,90 M50,10 L50,90 M60,10 L60,90 M70,10 L70,90" stroke="white" stroke-width="0.5"/>
+                            </svg>
+                            🧵
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Handicraft</span>
+                        <h3>Handwoven Shawls</h3>
+                        <p>Traditional woolen shawls with geometric mountain patterns.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="crafts">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">🪵</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Handicraft</span>
+                        <h3>Wooden Carvings</h3>
+                        <p>Hand-carved doors, panels, and decorative pieces with folk motifs.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="crafts">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">🧺</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Handicraft</span>
+                        <h3>Bamboo Crafts</h3>
+                        <p>Baskets, containers, and utilitarian crafts made from local bamboo.</p>
+                    </div>
+                </div>
+
+                <!-- Performance Items -->
+                <div class="portfolio-item" data-category="performances">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">📹</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Live Performance</span>
+                        <h3>Himalayan Folk Festival 2025</h3>
+                        <p>Main stage solo performance in Dehradun, Uttarakhand.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="performances">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">📹</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Live Performance</span>
+                        <h3>India International Centre, Delhi</h3>
+                        <p>Cultural evening showcasing Kumaoni music and art.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="performances">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">📹</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Workshop</span>
+                        <h3>School Workshops</h3>
+                        <p>Teaching Aipan art and folk songs to children in Uttarakhand villages.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Commission CTA -->
+    <section class="commission-cta">
+        <div class="container">
+            <h2>Interested in commissioning a piece?</h2>
+            <p>I accept commissions for custom Aipan paintings, personalized songs, and handcrafted items.</p>
+            <a href="support.html" class="btn btn-primary">Commission Work</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>मीरा बिष्ट</h3>
+                    <p>Folk artist preserving the cultural heritage of Uttarakhand through music, art, and storytelling.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="performances.html">Performances</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li>📧 meera.bisht@example.com</li>
+                        <li>📱 WhatsApp: +91 98765 43210</li>
+                        <li>📷 @meera.folkartist</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Meera Bisht. Made with ❤️ in the Himalayas</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
